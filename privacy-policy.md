@@ -38,7 +38,7 @@ We do not sell data, and we do not use it to train machine learning models.
 ## Your choices
 
 - `!privacy` shows what is kept about you and lets you stop the deleted and edited message memory.
-- To see or delete other data, contact us at **[your contact: a support server invite or an email address]**.
+- To see or delete other data, contact us at **https://discord.gg/ZKKmBmJxAv**.
 
 ## Changes
 
